@@ -4,7 +4,7 @@ A skill for Claude that makes funny, scroll-stopping poster ads for any brand: o
 
 ![Three sample posters: a treadmill covered in laundry on a museum plinth, "Purchased January."; a smoking laptop on a bag of frozen peas, "Running smoothly."; a cracked glass crash helmet, "It was the cheapest quote."](examples/banner.jpg)
 
-The brands above are made up. Each picture cost about $0.07 to make, and the [prompts are here](examples/prompts.md).
+The brands above are made up. Each picture cost about $0.07 to make, and [each poster is taken apart here](examples/README.md): the pain, the joke, the headline and the full prompt.
 
 ## How it works
 
@@ -57,7 +57,7 @@ Tested on a Mac. The Windows and Linux steps are written but not yet tested, so 
 | `references/pictures.md` | How to write picture prompts, and the quality checklist |
 | `references/openrouter-setup.md` | Setting up the account and key safely |
 | `scripts/` | Makes pictures with a spending cap, sets headlines, converts logos |
-| `examples/` | The posters above and the prompts behind them |
+| `examples/` | The posters above taken apart, with their prompts and layouts, so you or your agent can see how each idea works |
 
 ## Before you run paid ads
 

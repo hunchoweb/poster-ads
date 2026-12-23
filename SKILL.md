@@ -27,7 +27,9 @@ Done when you can say the pain in one plain sentence that a customer would say o
 
 ## 2. Ideas
 
-Read [references/ideas.md](references/ideas.md) and write at least twice as many ideas as needed, then keep the best. It covers how to find the joke, how to test it, and where the logo goes.
+First open the three posters in [examples/README.md](examples/README.md), pictures included. Each one is taken apart: the pain, the joke, the headline and where a logo would go. That is the standard to reach. If the person isn't sure what this style means, show them those posters.
+
+Then read [references/ideas.md](references/ideas.md) and write at least twice as many ideas as needed, then keep the best. It covers how to find the joke, how to test it, and where the logo goes.
 
 Done when every kept idea passes the tests there.
 
@@ -41,7 +43,7 @@ Then wait for a yes. If they already told you to go ahead and make them, treat t
 
 If there is no OpenRouter key yet, follow [references/openrouter-setup.md](references/openrouter-setup.md). No key wanted? Give them the finished prompts to paste into any image app and carry on from the pictures they bring back.
 
-Write the prompts file using [references/pictures.md](references/pictures.md), then:
+Write the prompts file using [references/pictures.md](references/pictures.md), with [examples/prompts.md](examples/prompts.md) as a finished example, then:
 
 ```bash
 python3 SKILL/make_pictures.py prompts.md --dry-run
@@ -54,7 +56,7 @@ Open every picture at full size and go through the checklist in pictures.md. A p
 
 ## 5. Posters
 
-Words go on in the layout, where they stay sharp, spelled right and editable. Copy [assets/posters.example.json](assets/posters.example.json), fill it in, then:
+Words go on in the layout, where they stay sharp, spelled right and editable. Copy [assets/posters.example.json](assets/posters.example.json), fill it in ([examples/posters.json](examples/posters.json) has the settings of the three samples), then:
 
 ```bash
 python3 SKILL/make_posters.py posters.json

@@ -1,0 +1,34 @@
+{
+  "posters": [
+    {
+      "name": "treadmill",
+      "picture": "pictures/USE-THE-REAL-FILE-NAME-treadmill.png",
+      "ratio": "4:5",
+      "ink": "#ffffff",
+      "headline": "Purchased January.",
+      "left": "A gym you’ll come back to",
+      "right": "plodgym.example",
+      "headline_px": 104
+    },
+    {
+      "name": "laptop",
+      "picture": "pictures/USE-THE-REAL-FILE-NAME-laptop.png",
+      "ratio": "4:5",
+      "ink": "#ffffff",
+      "headline": "Running smoothly.",
+      "left": "Same-day laptop repairs",
+      "right": "mendabit.example",
+      "headline_px": 104
+    },
+    {
+      "name": "helmet",
+      "picture": "pictures/USE-THE-REAL-FILE-NAME-helmet.png",
+      "ratio": "4:5",
+      "ink": "#ffffff",
+      "headline": "It was the<br>cheapest quote.",
+      "left": "Cover that holds up",
+      "right": "thudinsurance.example",
+      "headline_px": 100
+    }
+  ]
+}
