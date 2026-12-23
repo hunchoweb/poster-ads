@@ -1,0 +1,13 @@
+{
+  "left": "What the brand does",
+  "right": "brand.com",
+  "posters": [
+    {
+      "name": "treadmill",
+      "picture": "pictures/USE-THE-REAL-FILE-NAME.png",
+      "headline": "Purchased January.",
+      "ratio": "3:4",
+      "ink": "#ffffff"
+    }
+  ]
+}
