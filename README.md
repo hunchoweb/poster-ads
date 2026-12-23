@@ -11,8 +11,9 @@ The brands above are made up. Each picture cost about $0.07 to make, and [each p
 1. **Brief.** You say what the brand does and send your logo, colours and a few designs you like.
 2. **Ideas.** Claude turns the pain your customers complain about into a picture joke, and shows you a table of ideas. This is free.
 3. **You approve.** Nothing is spent before you say yes.
-4. **Pictures.** An image model draws them through OpenRouter. You can compare models on one picture first.
-5. **Posters.** Headlines go on top as real text, so they stay sharp and spelled right. The skill checks contrast, size and margins, then exports PNGs for feed, poster, square or story.
+4. **References.** Claude looks up photos of the real object first, so a bicycle is built like a bicycle, and plans every word and angle before paying.
+5. **One picture.** An image model draws a rough draft, Claude lists what's wrong, and one final version fixes it. You see it finished before any others are made.
+6. **Posters.** Headlines go on top as real text, so they stay sharp and spelled right. The skill checks contrast, size and margins, then exports PNGs for feed, poster, square or story.
 
 It also works on a dull content calendar: ask it which posts to keep, fix or remake.
 

@@ -43,10 +43,15 @@ Then wait for a yes. If they already told you to go ahead and make them, treat t
 
 If there is no OpenRouter key yet, follow [references/openrouter-setup.md](references/openrouter-setup.md). No key wanted? Give them the finished prompts to paste into any image app and carry on from the pictures they bring back.
 
+**Plan on paper and find real photos before paying.** Follow "Before you pay" in [references/pictures.md](references/pictures.md): work out how the scene would really work, collect photos of the real object, and pass the best one to the model as a reference. Without a reference, models invent objects that look wrong to anyone who has used the real one.
+
+**Make one picture first.** Draft it, list its faults, fix them all in one final version, add the headline and show it. Make the rest only after a yes, so a wrong direction costs one picture instead of a set.
+
 Write the prompts file using [references/pictures.md](references/pictures.md), with [examples/prompts.md](examples/prompts.md) as a finished example, then:
 
 ```bash
 python3 SKILL/make_pictures.py prompts.md --dry-run
+python3 SKILL/make_pictures.py prompts.md --only NAME --models draft
 python3 SKILL/make_pictures.py prompts.md --only NAME --models gpt,nano,seedream,muse
 ```
 

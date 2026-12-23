@@ -21,6 +21,7 @@ BASE = os.environ.get("OPENROUTER_BASE", "https://openrouter.ai/api/v1")
 # short name: (OpenRouter model id, settings, usual price per picture in dollars, highest price to allow for in the spending cap)
 MODELS = {
     "gpt": ("openai/gpt-image-2.6-sunburst", {"quality": "high"}, 0.08, 0.40),
+    "draft": ("openai/gpt-image-2.6-sunburst", {"quality": "low"}, 0.05, 0.10),  # the same model, rough: for checking the idea and the angle
     "nano": ("google/gemini-nano-banana-3", {"resolution": "2K"}, 0.06, 0.08),
     "nanopro": ("google/gemini-3-pro-image", {"resolution": "2K"}, 0.15, 0.20),
     "seedream": ("bytedance-seed/seedream-5-5", {"resolution": "2K"}, 0.04, 0.08),
@@ -78,7 +79,7 @@ def main():
 
     def run(job):
         n, m, t = job; model, settings, *_ = MODELS[m]; p = pics[n]
-        body = {"model": model, "prompt": p["prompt"], **settings, **({"size": SIZES[p["ratio"]]} if m == "gpt" else {"aspect_ratio": p["ratio"]})}
+        body = {"model": model, "prompt": p["prompt"], **settings, **({"size": SIZES[p["ratio"]]} if m in ("gpt", "draft") else {"aspect_ratio": p["ratio"]})}
         if p["refs"]: body["input_references"] = [{"type": "image_url", "image_url": {"url": data_url(r)}} for r in p["refs"]]
         req = urllib.request.Request(f"{BASE}/images", data=json.dumps(body).encode(), headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"})
         start = time.time()

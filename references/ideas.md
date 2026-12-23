@@ -26,6 +26,7 @@ Use the local detail of the audience: their buses, food, office habits, holidays
 - **Same pain.** The joke is about the problem this brand removes, so remembering it means remembering the brand.
 - **First thought.** If it was your first idea, it is everyone's first idea. Push once more.
 - **One thing.** One subject, one idea. If the picture needs a second object to explain it, change the picture.
+- **No insider words.** A stranger understands every word in the picture and the headline. Show what the product gives people ("Fix the tap, Sam, Friday"), not its own terms or codes ("Item 00001").
 - **Kind.** The target is the situation. Leave out tragedy, real people's faces, and groups of people as the punchline.
 - **True.** Nothing in it promises a feature or number the brand cannot back up.
 
